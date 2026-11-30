@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --gv-yellow: #fde047;
+}
+
+html,
+body {
+  background: #000000;
+  color: #ffffff;
+  min-height: 100%;
+  overscroll-behavior: none;
+}
+
+/* Foco extremadamente visible para teclado y lectores de pantalla */
+:focus-visible {
+  outline: 6px solid var(--gv-yellow);
+  outline-offset: 3px;
+}
+
+select,
+input,
+textarea {
+  color-scheme: dark;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
